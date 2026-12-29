@@ -4,6 +4,7 @@
 def get_number(prompt):
     while True:
         try:
+            number = float(input(prompt))
             return number
         except ValueError:
             print("Invalid input! Please enter a valid number.")
